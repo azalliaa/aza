@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery with File Size Options</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">Azalia</div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#biodata" class="nav-link">Biodata</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#form" class="nav-link">Tambah Foto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active-section">
+            <div class="container home-container">
+                <div class="home-content">
+                    <h1>Selamat Datang di Website Saya</h1>
+                    <p>Website ini menampilkan biodata saya dan juga dokumentasi kegiatan saya.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biodata Section -->
+        <section id="biodata" class="section">
+            <div class="container">
+                <h2 class="section-title">Biodata</h2>
+                <div class="biodata-card">
+                    <div class="biodata-item">
+                        <div class="biodata-label">Nama Lengkap</div>
+                        <div class="biodata-value">Priyamukti Azalia Trihapsoro</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Nama Panggilan</div>
+                        <div class="biodata-value">Mukti / Azalia</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Gender</div>
+                        <div class="biodata-value">Laki-laki</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Tempat, Tanggal Lahir</div>
+                        <div class="biodata-value">Jakarta, 15 Mei 2000</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Alamat</div>
+                        <div class="biodata-value">Komp. Manglayang Regency, Kec. Cileunyi, Kab. Bandung, Jawa Barat</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Email</div>
+                        <div class="biodata-value">mumukmumuk15@gmail.com</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">No. Telepon</div>
+                        <div class="biodata-value">0814-6080-2995</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Sekolah</div>
+                        <div class="biodata-value">SMK Bakti Nusantara 666</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Jurusan</div>
+                        <div class="biodata-value">Rekayasa Perangkat Lunak</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Hobi</div>
+                        <div class="biodata-value">Pramuka, Renang, Jalan-jalan</div>
+                    </div>
+                    <div class="biodata-item">
+                        <div class="biodata-label">Cita-cita</div>
+                        <div class="biodata-value">Mandor tambang / fifo</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Gallery Foto</h2>
+                <div class="gallery-container" id="gallery-container">
+                    <!-- Gallery akan diisi oleh JavaScript -->
+        </section>
+
+        <!-- Form Section dengan File Size Options -->
+        <section id="form" class="section">
+            <div class="container">
+                <h2 class="section-title">Tambah Foto Baru</h2>
+                <div class="form-container">
+                    <form id="photo-form">
+                        <div class="form-group">
+                            <label for="photo-name">Nama Foto</label>
+                            <input type="text" id="photo-name" required placeholder="Contoh: Liburan di Pantai">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="photo-desc">Deskripsi</label>
+                            <textarea id="photo-desc" rows="3" required placeholder="Ceritakan tentang foto ini..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="photo-file">Pilih Foto</label>
+                            <input type="file" id="photo-file" accept="image/*" required>
+                        </div>
+
+                        <!-- File Size Options -->
+                        <div class="form-group">
+                            <label>Pilih Ukuran File</label>
+                            <div class="file-size-options" id="size-options">
+                                <div class="size-option selected" data-quality="0.9" data-max-width="1920">
+                                    <div class="size-label">Original</div>
+                                    <div class="size-detail">~kualitas asli</div>
+                                </div>
+                                <div class="size-option" data-quality="0.7" data-max-width="1280">
+                                    <div class="size-label">Besar</div>
+                                    <div class="size-detail">&lt; 2 MB</div>
+                                </div>
+                                <div class="size-option" data-quality="0.5" data-max-width="800">
+                                    <div class="size-label">Sedang</div>
+                                    <div class="size-detail">&lt; 500 KB</div>
+                                </div>
+                                <div class="size-option" data-quality="0.3" data-max-width="480">
+                                    <div class="size-label">Kecil</div>
+                                    <div class="size-detail">&lt; 100 KB</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Image Preview -->
+                        <div class="image-preview" id="image-preview-container" style="display: none;">
+                            <img id="image-preview" src="#" alt="Preview">
+                            <div class="file-info" id="file-info"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Upload Foto</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal untuk Lihat Foto -->
+    <div id="photo-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <img id="modal-image" src="#" alt="Foto">
+            <div id="modal-caption"></div>
+        </div>
+    </div>
+
+    <!-- Modal Konfirmasi Hapus -->
+    <div id="delete-modal" class="delete-modal">
+        <div class="delete-modal-content">
+            <h3>Hapus Foto</h3>
+            <p>Apakah Anda yakin ingin menghapus foto ini?</p>
+            <div class="delete-modal-buttons">
+                <button class="btn-delete-confirm" id="confirm-delete">Hapus</button>
+                <button class="btn-cancel" id="cancel-delete">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Edit Foto -->
+    <div id="edit-modal" class="edit-modal">
+        <div class="edit-modal-content">
+            <h3>Edit Foto</h3>
+            <form id="edit-form">
+                <div class="form-group">
+                    <label for="edit-name">Nama Foto</label>
+                    <input type="text" id="edit-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-desc">Deskripsi</label>
+                    <textarea id="edit-desc" rows="3" required></textarea>
+                </div>
+                <div class="edit-modal-buttons">
+                    <button type="submit" class="btn-edit-save">Simpan</button>
+                    <button type="button" class="btn-cancel" id="cancel-edit">Batal</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript External -->
+    <script src="script.js"></script>
+</body>
+</html>
